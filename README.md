@@ -5,8 +5,6 @@ A small farm, a friendly market, and room to grow. Green Market Game is an origi
 - [Web Game](https://fitzgerald-manurac.github.io/Green-Market-Game/)
 - [Android APK](https://github.com/Fitzgerald-Manurac/Green-Market-Game/releases/latest)
 - [Windows Installer](https://github.com/Fitzgerald-Manurac/Green-Market-Game/releases/latest)
-- [Architecture](docs/architecture.md)
-- [Development and deployment](docs/development.md)
 
 ## Gameplay
 
