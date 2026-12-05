@@ -213,22 +213,6 @@ Game rules live outside rendering. A storage interface separates game state from
 
 The world uses original Blender-authored props with shared geometry and materials. The player is a single skinned Blender mesh with distance-driven walking, smooth turning, and blended two-handed carrying. NPCs retain their lightweight existing models. SVG icons support the HTML interface; small canvas textures provide readable world labels. Audio uses original procedural sounds, so no external model or sound pack is needed. The interface uses optional Google Fonts with system-font fallbacks. Third-party fonts and libraries retain their respective licenses. See [asset credits](docs/credits.md).
 
-## Roadmap
-
-### Phase 2 — A busier neighborhood market
-
-A storage room, additional recipes and more playtested chapter goals. Current chapters, optional contracts, regulars and milestone rewards are described in the [career update](docs/career-update.md).
-
-### Phase 3 — A growing business
-
-Multiple locations; expanded cosmetic options; live activation of the isolated account/cloud-backup service; server-validated leaderboards. Current local reports and earned sign themes do not require an account.
-
-### Phase 4 — More ways to play
-
-An installable PWA; Android and iOS packaging; a backend where needed; optional social or multiplayer features.
-
-These are future possibilities, not features required to run the current game.
-
 ## License
 
 Project code and original assets are available under the [MIT License](LICENSE).
