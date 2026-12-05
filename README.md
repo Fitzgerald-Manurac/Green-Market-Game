@@ -2,7 +2,11 @@
 
 A small farm, a friendly market, and room to grow. Green Market Game is an original 3D browser management game: harvest fresh produce, fill your shelves, serve customers, and turn your first sales into a thriving little business.
 
-[Web Game](https://fitzgerald-manurac.github.io/Green-Market-Game/) · [Android APK](https://github.com/Fitzgerald-Manurac/Green-Market-Game/releases/latest) · [Windows Installer](https://github.com/Fitzgerald-Manurac/Green-Market-Game/releases/latest) · [Architecture](docs/architecture.md) · [Development and deployment](docs/development.md)
+- [Web Game](https://fitzgerald-manurac.github.io/Green-Market-Game/)
+- [Android APK](https://github.com/Fitzgerald-Manurac/Green-Market-Game/releases/latest)
+- [Windows Installer](https://github.com/Fitzgerald-Manurac/Green-Market-Game/releases/latest)
+- [Architecture](docs/architecture.md)
+- [Development and deployment](docs/development.md)
 
 ## Gameplay
 
