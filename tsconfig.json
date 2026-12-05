@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "types": ["vite/client"]
+  },
+  "include": ["src", "vite.config.ts", "tests"],
+  "exclude": [
+    "src/game/GameRuntime 2.ts",
+    "src/game/rendering/Models 2.ts",
+    "src/game/rendering/WorldRenderer 2.ts",
+    "src/game/rendering/world/WorldKit 2.ts"
+  ]
+}
